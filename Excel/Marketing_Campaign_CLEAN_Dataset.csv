@@ -1,0 +1,278 @@
+CampaignID,CampaignName,Channel,Month,Spend,Impressions,Clicks,Leads,Conversions,Revenue,Validation Checks
+CMP1000,Luxury Homes,Google Ads,Jun,2753,74196,1901,267,70,52920,Valid
+CMP1001,Premium Collection,Facebook,Jun,4964,119974,3051,361,107,45582,Valid
+CMP1002,Luxury Homes,Facebook,Apr,1292,104104,7216,869,258,588498,Valid
+CMP1003,Investment Properties,Facebook,Jun,1069,22012,1239,180,62,83886,Valid
+CMP1004,Apartments,Facebook ,May,1901,150021,9157,499,91,118209,Valid
+CMP1005,Apartments,Facebook,Feb,3077,65738,3673,328,107,243853,Valid
+CMP1006,Autumn Deals,Email,Mar,2296,46262,2112,92,8,6792,Valid
+CMP1007,City Living,Instagram ,May,594,188332,11384,1505,338,504296,Valid
+CMP1008,Apartments,Facebook,May,1371,173918,5372,676,165,169290,Valid
+CMP1009,City Living,Google Ads,Jan,3473,90612,2424,160,37,26714,Valid
+CMP1010,City Living,Facebook,Mar,4822,169014,6696,413,93,113739,Valid
+CMP1012,Apartments,Organic Search,Feb,4917,44684,2709,439,103,143685,Valid
+CMP1013,City Living,Google Ads,Jun,1306,25889,988,79,24,34032,Valid
+CMP1014,Luxury Homes,Organic Search,May,1302,23261,1294,143,12,9384,Valid
+CMP1015,Summer Sale,Facebook,Apr,517,112346,3209,473,95,202540,Valid
+CMP1016,Family Homes,Google Ads,May,4941,25979,1620,62,14,34426,Valid
+CMP1017,Luxury Homes,Facebook,Apr,1482,159336,4339,517,127,268859,Valid
+CMP1018,Apartments,Email,Feb,2957,129858,4172,595,59,134343,Valid
+CMP1019,Investment Properties,Facebook,Feb,3527,84707,1782,276,74,31968,Valid
+CMP1020,Luxury Homes,Facebook,Mar,2808,168552,4170,339,90,133290,Valid
+CMP1021,Summer Sale,Google Ads,Mar,1571,177015,13910,754,150,322650,Valid
+CMP1022,Investment Properties,Facebook,Apr,1544,20965,662,109,32,18016,Valid
+CMP1023,Spring Offers,Facebook,Feb,1831,56413,4044,136,37,65120,Valid
+CMP1024,Luxury Homes,Email,Jan,4355,68309,1637,274,47,62604,Valid
+CMP1025,Investment Properties,Email,Jun,4892,96808,7332,346,118,133458,Valid
+CMP1026,Spring Offers,Facebook,Apr,2057,76773,1006,95,20,24140,Valid
+CMP1027,Apartments,Instagram,Jun,3845,95506,3645,270,30,63660,Valid
+CMP1028,Summer Sale,Instagram,Mar,2221,122692,7975,964,160,353440,Valid
+CMP1029,Luxury Homes,Instagram,May,3245,34480,2320,330,86,113520,Valid
+CMP1030,City Living,Email,Jun,2092,198310,11649,1213,176,74272,Valid
+CMP1031,Premium Collection,Organic Search,Jan,2541,41813,1754,263,68,115532,Valid
+CMP1032,Premium Collection,Organic Search,Feb,4388,127983,3601,241,60,143040,Valid
+CMP1033,Premium Collection,Facebook,Feb,1735,70623,2599,137,18,37782,Valid
+CMP1034,Autumn Deals,Google Ads,May,3616,135037,1406,116,32,67712,Valid
+CMP1035,City Living,Google Ads,Apr,3253,185341,10664,966,120,277680,Valid
+CMP1036,Luxury Homes,Email,Feb,4282,57639,779,67,9,15642,Valid
+CMP1038,Luxury Homes,Facebook,Apr,2599,106703,2320,280,78,67782,Valid
+CMP1039,Spring Offers,Email,Jun,2124,29922,1539,237,34,55590,Valid
+CMP1040,Spring Offers,LinkedIn,Jan,4644,179749,6091,958,289,240448,Valid
+CMP1041,Premium Collection,Instagram,May,4908,136745,5817,895,214,368080,Valid
+CMP1042,Autumn Deals,Email ,Mar,735,139579,9710,556,76,110808,Valid
+CMP1043,Luxury Homes,Facebook,Jun,3829,138077,6746,445,92,221720,Valid
+CMP1044,Autumn Deals,LinkedIn,Apr,4849,100113,3983,565,95,214510,Valid
+CMP1045,First Time Buyers,Facebook,Feb,4466,82482,5008,883,195,304005,Valid
+CMP1046,First Time Buyers,Instagram,Jan,946,155059,4721,810,204,491640,Valid
+CMP1047,Summer Sale,Instagram,Apr,1434,27129,1032,42,10,6190,Valid
+CMP1048,Spring Offers,Facebook,May,3616,128099,9427,703,167,360052,Valid
+CMP1049,Family Homes,Instagram,Jun,1165,51171,1370,154,18,37314,Valid
+CMP1050,City Living,Facebook,Jun,2412,79351,5169,639,165,199650,Valid
+CMP1052,Apartments,Google Ads,Jan,2375,186763,12796,1487,500,751500,Valid
+CMP1053,Autumn Deals,Email,Jun,4528,33918,1455,132,22,18216,Valid
+CMP1054,Premium Collection,Google Ads,Apr,1221,92448,2557,121,34,13736,Valid
+CMP1055,City Living,Google Ads,Feb,2687,153974,2951,216,68,162180,Valid
+CMP1056,Premium Collection,Email,Jan,2340,39743,1681,80,24,58584,Valid
+CMP1058,Autumn Deals,Organic Search,Feb,4158,151185,6637,530,151,293695,Valid
+CMP1059,Spring Offers,Google Ads,Mar,4374,194871,14408,1256,435,445005,Valid
+CMP1060,City Living,Facebook,May,4243,14023,849,77,19,19608,Valid
+CMP1061,Investment Properties,Email,Mar,4497,151824,1899,76,19,29963,Valid
+CMP1062,City Living,Facebook,Jun,2953,17588,232,34,5,9675,Valid
+CMP1063,Autumn Deals,Email,May,2472,140460,10379,534,109,156960,Valid
+CMP1064,Luxury Homes,Organic Search,Mar,2950,177493,13727,1833,372,608964,Valid
+CMP1065,Apartments,Google Ads,Jun,3742,81953,865,138,40,24000,Valid
+CMP1066,Investment Properties,Facebook,Jun,2057,172762,4758,681,195,187200,Valid
+CMP1067,First Time Buyers,Facebook,Mar,3176,118921,2651,132,29,55042,Valid
+CMP1068,Apartments,LinkedIn ,Jan,4336,29739,590,103,32,64864,Valid
+CMP1069,City Living,LinkedIn,Jun,2647,163238,5986,752,135,183195,Valid
+CMP1070,City Living,Instagram,Jun,3844,40585,802,137,22,53174,Valid
+CMP1072,Investment Properties,Facebook,Jun,3509,152728,11167,1415,136,208080,Valid
+CMP1073,Autumn Deals,Google Ads,Jan,3232,73850,5850,866,117,146016,Valid
+CMP1075,First Time Buyers,Instagram ,Jan,1538,120352,5635,799,166,312412,Valid
+CMP1076,Premium Collection,Instagram,Apr,755,25945,2073,325,63,53046,Valid
+CMP1077,Apartments,LinkedIn,Apr,4846,87305,3645,440,46,39928,Valid
+CMP1078,Family Homes,Email,Mar,4215,114524,4480,198,38,54872,Valid
+CMP1079,Luxury Homes,LinkedIn,Feb,991,163738,12601,1439,375,780750,Valid
+CMP1080,Autumn Deals,Instagram,Mar,1348,161497,7351,391,82,69126,Valid
+CMP1081,Premium Collection,Google Ads,May,2690,17589,398,53,8,14328,Valid
+CMP1082,Summer Sale,Facebook,Jun,4845,66395,2412,236,28,46928,Valid
+CMP1083,Autumn Deals,Google Ads,Jun,1168,81330,3335,312,76,159296,Valid
+CMP1084,City Living,Instagram,Jan,2306,113615,8965,342,46,58190,Valid
+CMP1086,Autumn Deals,Email,May,3813,195990,10742,788,149,257770,Valid
+CMP1087,Luxury Homes,Facebook,Apr,3780,147353,2284,366,102,133314,Valid
+CMP1088,Investment Properties,LinkedIn,Jun,1709,71936,1237,84,10,10260,Valid
+CMP1089,Autumn Deals,Organic Search,Jun,3147,174421,5604,537,110,180400,Valid
+CMP1090,Investment Properties,Instagram,Jan,1239,171220,8832,774,183,103944,Valid
+CMP1091,Summer Sale,Organic Search,Jan,3313,197253,3136,398,36,78948,Valid
+CMP1092,Investment Properties,Google Ads,Jun,3241,27278,902,102,18,25776,Valid
+CMP1093,First Time Buyers,LinkedIn,Mar,3710,43803,2262,386,63,122346,Valid
+CMP1094,Premium Collection,Facebook,Jun,3968,143297,5062,427,54,68958,Valid
+CMP1095,Luxury Homes,Google Ads,Jun,3258,172013,3298,285,35,37730,Valid
+CMP1096,Autumn Deals,Instagram,Jun,4177,71342,3380,258,76,176396,Valid
+CMP1097,Spring Offers,Email,Feb,2135,168508,3317,223,56,107520,Valid
+CMP1098,Apartments,Organic Search,May,1707,124680,2047,340,102,186762,Valid
+CMP1099,Family Homes,Google Ads,Mar,1311,197355,10952,1628,190,299250,Valid
+CMP1100,Luxury Homes,Google Ads,Mar,2266,49195,2381,331,73,62415,Valid
+CMP1101,Luxury Homes,Facebook,Apr,4891,14308,776,90,24,38232,Valid
+CMP1103,Investment Properties,Facebook,Mar,2475,182255,9837,1433,399,702639,Valid
+CMP1104,City Living,Facebook,Feb,1016,197706,12719,1254,199,115221,Valid
+CMP1105,City Living,Instagram,Jan,2065,85002,2974,437,137,240983,Valid
+CMP1106,Investment Properties,Facebook,Apr,4575,106297,7940,856,253,540914,Valid
+CMP1107,Apartments,Instagram,Apr,3990,53684,3128,258,23,42412,Valid
+CMP1108,Spring Offers,LinkedIn,May,1810,18163,363,43,12,6504,Valid
+CMP1110,Premium Collection,Facebook,Mar,2632,194559,8023,1439,226,544886,Valid
+CMP1111,Investment Properties,LinkedIn,Jun,1031,154178,7393,1210,374,416262,Valid
+CMP1112,Summer Sale,LinkedIn,May,3522,132527,8780,989,242,182226,Valid
+CMP1113,Autumn Deals,Facebook,Feb,3097,178385,2709,270,59,54575,Valid
+CMP1114,Summer Sale,Facebook,May,1753,89724,1931,151,40,72680,Valid
+CMP1115,Apartments,Facebook,Jun,2980,171068,8098,853,107,110317,Valid
+CMP1116,Summer Sale,Facebook,Jan,2668,180689,4473,518,127,66548,Valid
+CMP1117,Spring Offers,Instagram,Apr,1097,190515,2704,259,54,66690,Valid
+CMP1118,Spring Offers,Facebook,Mar,4718,157233,2741,181,20,44820,Valid
+CMP1119,First Time Buyers,LinkedIn,May,3061,59763,3790,396,86,210012,Valid
+CMP1120,Autumn Deals,LinkedIn,Jan,914,83755,3739,607,155,360685,Valid
+CMP1121,Investment Properties,Email,Mar,870,115010,1561,178,31,49042,Valid
+CMP1122,Luxury Homes,Facebook,Jan,3726,107831,7078,572,190,188100,Valid
+CMP1123,City Living,Organic Search,Feb,4723,46642,1537,187,23,37375,Valid
+CMP1124,Summer Sale,LinkedIn,Mar,1397,119193,6062,906,249,126741,Valid
+CMP1126,Spring Offers,Facebook,Apr,2170,117577,5305,645,133,87115,Valid
+CMP1127,First Time Buyers,Organic Search,May,3304,153202,5331,777,213,315666,Valid
+CMP1128,Apartments,Instagram,Jun,2198,190942,11332,878,152,231040,Valid
+CMP1129,First Time Buyers,Instagram,Jan,2856,197207,3063,516,132,311784,Valid
+CMP1130,Autumn Deals,Facebook ,Feb,915,185592,13615,869,124,100440,Valid
+CMP1131,First Time Buyers,Email,Jun,4396,135160,7506,1076,169,265161,Valid
+CMP1132,Summer Sale,Facebook,Apr,1940,19526,1558,139,29,45965,Valid
+CMP1133,Apartments,Organic Search,Jun,4950,147446,6572,1122,347,803999,Valid
+CMP1134,Summer Sale,LinkedIn,Mar,2082,56004,2955,371,70,150570,Valid
+CMP1135,Family Homes,Google Ads,Mar,3642,71740,2960,207,34,15164,Valid
+CMP1136,Premium Collection,Instagram,Jun,1461,177434,13153,976,240,311280,Valid
+CMP1137,City Living,Facebook,Feb,1170,147758,6098,826,83,71297,Valid
+CMP1138,Premium Collection,Organic Search,Jan,2182,197935,10059,438,95,59565,Valid
+CMP1139,Summer Sale,Email,Mar,524,67121,3388,124,21,13881,Valid
+CMP1140,First Time Buyers,Facebook,Jun,3943,108162,8598,751,236,459256,Valid
+CMP1141,First Time Buyers,Email,May,1543,68376,4679,671,230,528080,Valid
+CMP1142,Apartments,Facebook,Jun,1424,18445,1229,114,32,14848,Valid
+CMP1143,Family Homes,Google Ads,Apr,4095,71430,3413,488,141,137193,Valid
+CMP1144,Investment Properties,Facebook,Mar,1673,183070,8510,783,120,134040,Valid
+CMP1145,Premium Collection,LinkedIn,Jun,3910,117022,2392,206,58,135662,Valid
+CMP1146,Spring Offers,Email,May,4841,45151,1679,114,19,13737,Valid
+CMP1147,Autumn Deals,Google Ads,Jan,2041,164031,9956,1133,237,417831,Valid
+CMP1148,City Living,Facebook,Jun,2175,113974,8440,952,275,538725,Valid
+CMP1150,Apartments,Facebook,Feb,3202,70298,2572,398,85,151470,Valid
+CMP1153,Premium Collection,Instagram,Jan,4614,192939,11032,1665,542,454196,Valid
+CMP1154,Spring Offers,Facebook,Mar,3826,130323,6457,1152,162,118260,Valid
+CMP1155,Summer Sale,Google Ads,Jun,1903,31675,1425,135,39,30810,Valid
+CMP1157,Spring Offers,Facebook,Mar,1830,157838,4235,657,121,212718,Valid
+CMP1158,Investment Properties,Google Ads,Jan,4080,70855,4868,394,113,228712,Valid
+CMP1159,Premium Collection,Email,Apr,2021,188177,9599,835,240,386160,Valid
+CMP1160,Spring Offers,LinkedIn,Mar,1372,33991,352,26,4,6016,Valid
+CMP1161,Luxury Homes,LinkedIn,May,1262,166480,8634,679,124,197780,Valid
+CMP1162,Premium Collection,Facebook,Jun,3618,54433,1073,80,17,11203,Valid
+CMP1163,City Living,Facebook,Apr,1376,45517,1425,245,41,80196,Valid
+CMP1164,First Time Buyers,Instagram,Mar,2145,135569,4337,757,258,410994,Valid
+CMP1165,Spring Offers,LinkedIn,Jan,2136,165248,13188,751,215,109650,Valid
+CMP1166,Spring Offers,Organic Search,Feb,2980,73444,2033,107,20,38880,Valid
+CMP1167,Spring Offers,Google Ads,Mar,4898,165666,9057,387,111,205794,Valid
+CMP1168,Investment Properties,Email,Jan,586,35849,1007,107,23,30015,Valid
+CMP1169,Summer Sale,Organic Search,Jan,2920,119045,8861,379,115,112700,Valid
+CMP1172,Spring Offers,Google Ads,Jun,2259,63945,1885,255,75,61200,Valid
+CMP1173,City Living,LinkedIn,May,3683,170250,6380,300,52,118300,Valid
+CMP1174,First Time Buyers,LinkedIn,Jan,2454,90053,1637,140,16,31856,Valid
+CMP1175,First Time Buyers,Facebook,Apr,2866,46777,1080,168,41,76670,Valid
+CMP1176,Spring Offers,Organic Search,Apr,4136,138109,2998,344,101,131603,Valid
+CMP1177,City Living,Facebook,May,1435,80225,5155,791,141,80370,Valid
+CMP1178,Family Homes,Instagram,Jan,4184,78895,2714,413,82,72160,Valid
+CMP1179,Spring Offers,Facebook,May,1640,64164,4295,647,151,234201,Valid
+CMP1180,Premium Collection,Facebook,Feb,3871,25541,2029,324,37,34891,Valid
+CMP1181,Autumn Deals,Instagram,Jun,3893,108349,4511,564,179,139799,Valid
+CMP1184,Spring Offers,Facebook,Jun,1580,180392,5615,904,286,223652,Valid
+CMP1185,Apartments,Facebook,Apr,1200,194470,3240,200,20,26520,Valid
+CMP1186,First Time Buyers,Organic Search,Jan,3700,110419,1794,270,29,55245,Valid
+CMP1187,First Time Buyers,Facebook,May,1000,169991,9434,905,248,252960,Valid
+CMP1188,Luxury Homes,Email,Mar,3100,92445,6043,405,102,144432,Valid
+CMP1189,Apartments,Facebook,May,500,59452,3706,275,26,35880,Valid
+CMP1190,Investment Properties,LinkedIn,Feb,3700,158997,6274,702,88,204952,Valid
+CMP1191,Summer Sale,Email,May,2846,174776,10466,1518,295,603865,Valid
+CMP1192,Family Homes,Facebook,May,3176,112427,5739,829,211,141370,Valid
+CMP1193,Luxury Homes,Organic Search,May,950,91078,5157,663,84,37884,Valid
+CMP1194,Apartments,Facebook,Mar,1539,80454,4932,235,75,132900,Valid
+CMP1195,City Living,LinkedIn,Jan,4592,158605,3438,184,53,46216,Valid
+CMP1196,Spring Offers,Facebook,Feb,789,154930,10259,1406,361,476159,Valid
+CMP1197,Premium Collection,Google Ads,Feb,2328,145207,11427,1978,195,449475,Valid
+CMP1199,Investment Properties,Google Ads,Mar,511,182308,6624,932,151,187240,Valid
+CMP1200,Luxury Homes,Google Ads,Feb,4757,118280,6985,599,205,153135,Valid
+CMP1201,First Time Buyers,Facebook,Mar,2638,92577,6926,616,187,324632,Valid
+CMP1202,First Time Buyers,Facebook,Feb,4182,132173,4227,203,35,43750,Valid
+CMP1204,Premium Collection,Facebook,Jan,4285,36714,2433,124,10,13100,Valid
+CMP1205,Apartments,Facebook,Jan,1028,61839,4525,436,50,87900,Valid
+CMP1206,City Living,Google Ads,Apr,3995,55300,1923,319,49,109074,Valid
+CMP1207,Spring Offers,Organic Search,Jan,1218,83341,3067,284,71,100820,Valid
+CMP1209,City Living,LinkedIn,May,2406,51844,881,113,17,10693,Valid
+CMP1210,First Time Buyers,Facebook,Feb,3105,192878,6772,804,217,399280,Valid
+CMP1212,First Time Buyers,LinkedIn,Jan,679,48721,2487,416,120,227280,Valid
+CMP1213,First Time Buyers,Facebook,Jun,4078,177579,13717,1747,221,411281,Valid
+CMP1214,Summer Sale,Email,May,765,57731,3011,506,172,224288,Valid
+CMP1216,City Living,Email,Feb,3891,139258,9988,825,149,352087,Valid
+CMP1217,Summer Sale,Instagram,Jan,3110,78453,6010,247,31,60047,Valid
+CMP1218,City Living,Google Ads,Apr,1851,169204,12230,655,70,86870,Valid
+CMP1220,City Living,Facebook,Jan,710,64251,1410,104,10,8730,Valid
+CMP1221,First Time Buyers,LinkedIn,Apr,3526,58911,2427,168,34,45084,Valid
+CMP1222,Premium Collection,Email,May,2363,155123,2213,194,42,98448,Valid
+CMP1223,Autumn Deals,Facebook,Jan,4178,55319,4228,232,31,36859,Valid
+CMP1224,Autumn Deals,Instagram,Mar,1000,32813,1219,109,18,27558,Valid
+CMP1225,Luxury Homes,Email,Feb,1714,158529,8109,1165,388,322816,Valid
+CMP1227,City Living,Instagram,Mar,665,98569,6625,499,77,185801,Valid
+CMP1228,Investment Properties,Instagram,Jun,3914,168591,9304,541,74,152958,Valid
+CMP1229,Apartments,Email,Feb,4794,159074,1913,112,34,21624,Valid
+CMP1230,Premium Collection,Email,Jun,1514,188565,2289,196,47,52969,Valid
+CMP1231,Luxury Homes,Instagram ,Jan,3666,23015,492,56,19,24814,Valid
+CMP1232,Summer Sale,Organic Search,Feb,1918,167585,11070,703,171,282321,Valid
+CMP1233,Family Homes,Organic Search,Mar,4765,173474,6557,297,64,123648,Valid
+CMP1234,Apartments,LinkedIn,Mar,2639,181997,10879,1782,286,290004,Valid
+CMP1235,Investment Properties,Facebook,Jun,708,181809,8147,605,196,403172,Valid
+CMP1236,Family Homes,Organic Search,Jun,3436,142989,4434,246,63,71883,Valid
+CMP1237,Investment Properties,Facebook,Feb,3410,68544,4256,323,94,165158,Valid
+CMP1238,Autumn Deals,Facebook,Apr,2093,141197,2596,342,76,158992,Valid
+CMP1241,Premium Collection,Facebook,Jan,533,174282,10692,683,216,362448,Valid
+CMP1242,Apartments,Organic Search,Jun,4762,166334,7765,738,195,184860,Valid
+CMP1243,Spring Offers,Google Ads,Feb,2337,44394,1100,36,7,6328,Valid
+CMP1244,Summer Sale,Google Ads,Jun,1385,181328,12426,462,51,113169,Valid
+CMP1245,Apartments,Email,Jun,1327,183665,8526,1052,283,598545,Valid
+CMP1246,Family Homes,Facebook ,Mar,4785,62867,2203,201,24,58392,Valid
+CMP1247,Luxury Homes,Organic Search,Feb,1237,144140,2198,304,98,131908,Valid
+CMP1249,City Living,Instagram,Jun,1261,107680,7219,414,77,174713,Valid
+CMP1251,First Time Buyers,Organic Search,Apr,1425,117815,4812,190,48,21600,Valid
+CMP1253,City Living,Facebook,Jan,4527,94052,2526,443,41,53792,Valid
+CMP1254,Luxury Homes,Organic Search,Apr,3100,41118,3233,458,38,77976,Valid
+CMP1255,Apartments,Facebook,Jun,4237,99352,3520,134,18,40698,Valid
+CMP1256,Luxury Homes,Facebook,Jan,3296,103097,7020,1226,194,374614,Valid
+CMP1257,Spring Offers,Facebook,Mar,2104,59163,1091,172,23,27140,Valid
+CMP1258,City Living,Organic Search,Jun,4630,45294,3508,107,29,62988,Valid
+CMP1259,First Time Buyers,Facebook,Apr,3136,142149,10191,945,230,325680,Valid
+CMP1260,Premium Collection,Instagram,Jun,4987,92289,5521,940,235,287170,Valid
+CMP1262,Summer Sale,Email,Feb,934,185703,2592,181,52,81796,Valid
+CMP1263,Investment Properties,Organic Search,Jan,2337,179638,8854,581,169,266682,Valid
+CMP1264,Investment Properties,Google Ads,Jan,2558,63238,3379,497,156,206388,Valid
+CMP1265,Family Homes,Instagram,Apr,1953,188954,2874,501,139,123432,Valid
+CMP1266,Investment Properties,Organic Search,Jun,1768,20470,424,33,3,4899,Valid
+CMP1267,First Time Buyers,Facebook,May,1805,119033,5715,517,90,114570,Valid
+CMP1268,Premium Collection,Google Ads,Jan,3334,126828,3402,429,140,195720,Valid
+CMP1269,Premium Collection,Instagram,Jan,4734,108293,4981,529,111,179154,Valid
+CMP1270,Premium Collection,Google Ads,Jun,1036,65255,3714,542,169,361153,Valid
+CMP1271,Luxury Homes,Facebook,Jan,4261,197922,6574,283,26,37206,Valid
+CMP1272,Spring Offers,LinkedIn,Jan,3690,186501,3409,105,28,18452,Valid
+CMP1273,Apartments,Facebook,Mar,4085,109985,4141,534,111,144300,Valid
+CMP1274,Investment Properties,Google Ads,May,1658,42305,546,63,11,8228,Valid
+CMP1275,Premium Collection,Facebook,Feb,2007,67878,3609,245,27,16794,Valid
+CMP1276,Luxury Homes,Instagram,Jan,2117,162199,7153,569,65,88400,Valid
+CMP1277,Apartments,Facebook,May,3485,92924,7165,396,65,84955,Valid
+CMP1278,City Living,Organic Search,Apr,3438,90077,3971,183,46,33810,Valid
+CMP1279,Luxury Homes,Facebook,Jan,4654,175577,2139,250,47,59737,Valid
+CMP1281,First Time Buyers,Facebook,Apr,1804,56961,2827,324,102,101796,Valid
+CMP1282,Investment Properties,Facebook,Jan,2193,145760,10719,902,186,420732,Valid
+CMP1283,Apartments,Instagram,May,4959,159464,3535,452,80,57440,Valid
+CMP1284,City Living,Organic Search,May,554,141553,10155,974,138,213900,Valid
+CMP1285,Investment Properties,Facebook,Apr,4422,135572,3355,181,55,27005,Valid
+CMP1286,First Time Buyers,Google Ads,Feb,2615,57195,2640,239,81,38556,Valid
+CMP1287,City Living,Organic Search,Feb,2297,117680,6126,913,275,314600,Valid
+CMP1288,Luxury Homes,Facebook,Apr,3657,44658,785,47,14,34510,Valid
+CMP1289,Premium Collection,Facebook,Jan,4450,182855,3496,421,127,275209,Valid
+CMP1290,Spring Offers,LinkedIn,May,1300,121539,2354,239,34,25262,Valid
+CMP1291,Autumn Deals,Facebook,May,558,108311,6045,804,132,248556,Valid
+CMP1292,Autumn Deals,Instagram,Jun,3755,63397,2467,364,76,145616,Valid
+CMP1293,First Time Buyers,Facebook,Jun,2382,127072,8236,1419,151,374782,Valid
+CMP1294,Summer Sale,Facebook,Feb,4363,167350,6773,268,37,26899,Valid
+CMP1295,Autumn Deals,Google Ads,Feb,4549,125073,1344,211,69,108399,Valid
+CMP1296,Investment Properties,Facebook,Jun,500,51273,824,58,10,20180,Valid
+CMP1297,Premium Collection,LinkedIn,Mar,2765,69322,3635,215,71,29749,Valid
+CMP1299,Apartments,Facebook,Apr,2305,187448,11074,1661,317,585182,Valid
+CMP1000,Luxury Homes,Google Ads,Jun,2753,74196,1901,267,70,52920,Valid
+CMP1001,Premium Collection,Facebook,Jun,4964,119974,3051,361,107,45582,Valid
+CMP1002,Luxury Homes,Facebook,Apr,1292,104104,7216,869,258,588498,Valid
+CMP1003,Investment Properties,Facebook,Jun,1069,22012,1239,180,62,83886,Valid
+CMP1004,Apartments,Facebook ,May,1901,150021,9157,499,91,118209,Valid
+CMP1005,Apartments,Facebook,Feb,3077,65738,3673,328,107,243853,Valid
+CMP1006,Autumn Deals,Email,Mar,2296,46262,2112,92,8,6792,Valid
+CMP1007,City Living,Instagram ,May,594,188332,11384,1505,338,504296,Valid
+CMP1008,Apartments,Facebook,May,1371,173918,5372,676,165,169290,Valid
+CMP1009,City Living,Google Ads,Jan,3473,90612,2424,160,37,26714,Valid
